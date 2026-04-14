@@ -14,7 +14,7 @@ const Footer = () => {
           <img src={navbarIcon} alt='' style={{ width: "90px", height: "70px",color:"white" }} /><span  className='textnav' style={{color: "white"}}  >KidKinder
                   </span>
 
-            
+             
           </Col>
           <Col md={4} >
             <button className='btnfooter'>Sign Up Now</button>
